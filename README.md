@@ -1,40 +1,38 @@
 # 大众 ID3001 全屏 CarPlay
 
+**UI3.0 RC7.1.2 + V5**　·　SW 3001 / HCN1.1.153 / skin1  
 **开发者**　一二三亖　·　**抖音号**　`zxm_3666`
 
-**UI3.0 RC7.1 常驻版** · SW 3001 · HCN1.1.153 · skin1
+CarPlay 以 **1560 × 700** 全屏显示。右挥可调出原车侧栏，左挥或移开手即可收起。地图和音乐分屏保留原有比例。
 
-CarPlay 以 **1560 × 700** 全屏显示地图和应用。需要查看时间或操作空调时，向右挥手即可调出原车侧栏。侧栏覆盖在画面上方，CarPlay 保持原有比例。
+[新版功能](#新版功能) · [下载前请确认](#下载前请确认) · [界面预览](#界面预览) · [功能与操作](#功能与操作) · [验证范围](#验证范围) · [感谢与支持](#感谢与支持)
 
-[下载前请确认](#下载前请确认) · [使用前请阅读](#使用前请阅读) · [界面预览](#界面预览) · [功能与操作](#功能与操作) · [显示参数](#显示参数) · [验证范围](#验证范围) · [感谢与支持](#感谢与支持)
+> **本版仅供已配对的 RC7.1.1 原厂底部音量条常驻版升级。** 公开下载只有电脑工具和教程。没有匹配的专用升级包和签名，请勿安装。原厂未改车机、RC7.1 和其他试装版均不能直接使用。已常驻 RC7.1.2 的设备无需重装。
 
-> **适用范围**　RC7.1 仅支持从指定的 RC7 试用环境升级，需要匹配的启动记录、原机备份和配对恢复盘。固件版本相同也不能跨车使用。
+## 新版功能
+
+**V5 顶部音量条**　播放音乐时调节音量，顶部显示双音符。导航提示正在播报时调节，图标切换为方格旗。播报结束后再调音乐，图标切回双音符。静音时对应图标带斜线。仅打开地图不会切换音量通道。首次播放前也可显示提示，能否调节及上次音量的恢复仍由原车管理。
+
+![V5 顶部音量条的音频、导航播报及两种静音状态](docs/images/volume-v5.png)
+
+**显示比例自动修正**　开机时先请求 304 × 136 毫米的显示尺寸。参数生效且交接成功后，由车机界面程序的 Java 后台线程继续检查，早期守护进程退出。交接未完成时保留原守护。手机提前连接时，程序会等待合适的空闲时机，减少图标偏大、分屏排列变化的问题。
+
+**先试用，再保留**　试装前在电脑备份并校验，在车机准备两份回退文件。首次启动后确认功能，再决定是否保留。未保留时，下一次正常启动会尝试回到 RC7.1.1 和原厂底部音量条。常驻后仍可主动回滚。
 
 ## 下载前请确认
 
-**公开 ZIP 只含电脑端安装工具和教程。安装 CarPlay 全屏功能还需要以下两个专用文件，均不随公开 ZIP 提供。**
+[打开 RC7.1.2 + V5 发布页](https://github.com/hbiszxm/VW-ID3001-CarPlay/releases/tag/v3.0-rc7.1.2-tools) · [文件校验表](https://github.com/hbiszxm/VW-ID3001-CarPlay/releases/download/v3.0-rc7.1.2-tools/SHA256SUMS.txt) · [旧版 RC7.1 工具](https://github.com/hbiszxm/VW-ID3001-CarPlay/releases/tag/v3.0-rc7.1-tools)
 
-| 另需准备的文件 | 用途 |
-|---|---|
-| `RC71.zip` | 实际功能升级包，包含要安装到车机的程序 |
-| `RC71.zip.sig` | 配套的数字签名，用于验证升级包的来源和完整性 |
-
-请先解压下载的安装工具 ZIP，**保留 `RC71.zip` 原样，不要解压**。将两个专用文件放到与 `vw-install.exe`（Windows）或 `vw-install`（Mac）相同的文件夹，在该文件夹内打开终端。缺少任一文件或签名不匹配时，工具会停止。GitHub 的 Source code 压缩包不能替代专用升级包。
-
-### 电脑环境与依赖
-
-安装工具需要 **[Python 3.10 或更高版本](https://www.python.org/downloads/)**，无需额外安装第三方 Python 库。连接车机还需要 **OpenSSH 客户端**。请在电脑上分别运行下表中的命令。
-
-| 电脑平台 | 检查 Python 版本 | 检查 OpenSSH | 离线校验专用升级包 |
+| 电脑平台 | 安装工具 | 安装与回滚指南 | 依赖 |
 |---|---|---|---|
-| Windows x64 · PowerShell | `py -3 --version` 或 `python --version` | `ssh -V` | `.\vw-install.exe files` |
-| macOS · 终端 | `python3 --version` | `ssh -V` | `./vw-install files` |
+| Windows x64 | [下载 ZIP](https://github.com/hbiszxm/VW-ID3001-CarPlay/releases/download/v3.0-rc7.1.2-tools/VW-ID3001-RC7.1.2-V5-Windows-x64.zip) | [Windows 指南](https://github.com/hbiszxm/VW-ID3001-CarPlay/releases/download/v3.0-rc7.1.2-tools/Windows.md) | 64 位 Python 3.13+、PowerShell、系统 OpenSSH 客户端 |
+| macOS · Apple 芯片与 Intel | [下载 ZIP](https://github.com/hbiszxm/VW-ID3001-CarPlay/releases/download/v3.0-rc7.1.2-tools/VW-ID3001-RC7.1.2-V5-macOS-Universal.zip) | [Mac 指南](https://github.com/hbiszxm/VW-ID3001-CarPlay/releases/download/v3.0-rc7.1.2-tools/Mac.md) | Python 3.12+、系统 OpenSSH、en0 直连 |
 
-Windows 上如果找不到 `py`，只要 `python --version` 显示 3.10 或更高版本即可。离线校验依次出现 `SIGNATURE OK` 和 `PACKAGE OK` 表示签名与文件校验通过。车机兼容性仍需按教程另行检查。
+1. 按平台下载并核对 SHA-256，只解压工具 ZIP。需要 [Python](https://www.python.org/downloads/) 标准库，无需另装第三方库。
+2. 将本车的专用升级包 `RC712.zip` 和对应签名 `RC712.zip.sig` 原样放到工具旁边。两者不在公开下载中。旧版文件改名和 GitHub 自动生成的 Source code 压缩包都不能代替。
+3. 在工具目录打开终端，Windows 运行 `.\vw-install.exe files`，Mac 运行 `./vw-install files`。看到 `SIGNATURE OK` 和 `Local checks passed` 后，才可按平台指南核对车机状态。文件验签通过仍需检查设备匹配情况。
 
-升级前请在本地可写目录所在磁盘预留 **超过 1 GiB** 的可用空间，并确认电脑已获车机 SSH 授权、主机密钥已核对，能在无需交互输入密码的情况下连接。
-
-[下载 Windows / Mac 安装工具及教程](https://github.com/hbiszxm/VW-ID3001-CarPlay/releases/tag/v3.0-rc7.1-tools)
+开始前请核实 SSH 授权与主机指纹、原机备份及配对恢复盘。车辆停稳挂 P 挡，保持供电稳定，结束导航和通话，暂停播放并断开投屏。任何校验失败都请停止操作。
 
 ## 使用前请阅读
 
@@ -78,22 +76,26 @@ Windows 上如果找不到 `py`，只要 `python --version` 显示 3.10 或更�
 
 1560 × 700 是投屏分辨率。304 × 136 毫米是车机向 iPhone 请求的显示区域尺寸，用于计算界面比例。原车屏幕和原厂导航的分辨率保持不变。
 
-手机若在开机阶段提前连入，图标可能偏大。程序仅在条件允许时尝试一次自动断开与重连。通话、导航、音频占用或超时可能使修正推迟或跳过。若图标仍然偏大，请在停车后检查显示参数，避免反复断开和连接。
+手机若在开机阶段抢先连入，图标仍可能暂时偏大。启动初期仅在条件允许时尝试一次自动断开与重连。遇到通话、导航或音频占用时，修正可能延后。若图标仍偏大，请在停车、无通话导航及播放时暂时断开投屏，等车机空闲后再连接。避免反复重连。
 
 ## 版本说明
 
-RC7.1 通过外置布局加载界面，保留原厂 `MIBHMI` 和 `viewhandler.jar`。升级会更换启动脚本 `/vw/hmiroot.sh`，并新增 `/vw/ui3rc71/` 目录。启动检查、独立回滚与配对 U 盘恢复都依赖原机的恢复资料。
+本版更新启动脚本 `/vw/hmiroot.sh`，新增 `/vw/ui3rc712/` 和外置布局 `ui3-rc712.jar`。保留原厂 `MIBHMI`、`viewhandler.jar`、旧版 `ui3-layout.jar` 和 RC7.1.1 回退文件。
+
+启动健康检查异常时会尝试恢复。主动回滚的目标是 RC7.1.1，配对 U 盘可能进入原厂恢复流程，两者用途不同。请保管好电脑备份、恢复盘和本地专用文件。
 
 ## 验证范围
 
-| 项目 | 状态 |
+| 项目 | 结果 |
 |---|---|
-| 源码构建、布局加载、界面事件回放 | 验证通过 |
-| 电脑端文件校验、备份一致性与重复安装拦截 | 验证通过 |
-| 模拟启动异常与隔离环境下的回滚 | 验证通过 |
-| Windows 和 macOS 版管理工具的完整在线升级流程 | 验证通过 |
+| 单次试装、下次启动回退、原厂底部音量条恢复 | 验证通过 |
+| 常驻后再次启动、显示修正与后台守护交接 | 验证通过 |
+| V5 音频与导航图标切换、顶部单条显示 | 验证通过 |
+| Apple 芯片 Mac 工具离线验签、错误拦截 | 验证通过 |
+| Windows x64 工具 | 构建结果一致，启动与安装流程已模拟检查，未在原生 Windows 上联机验证 |
+| Intel Mac 工具 | 已检查构建和架构，未在 Intel Mac 上联机验证 |
 
-Windows 的操作设备、系统版本及安全策略不同，实际操作可能有差异。各平台本次发布的二进制工具测试范围见 [Release 说明](https://github.com/hbiszxm/VW-ID3001-CarPlay/releases/tag/v3.0-rc7.1-tools)。
+Windows 的操作设备、系统版本及安全策略不同，实际操作可能有差异。详见 [Release 说明](https://github.com/hbiszxm/VW-ID3001-CarPlay/releases/tag/v3.0-rc7.1.2-tools)。
 
 ## 免责声明
 
