@@ -1,12 +1,12 @@
 # 大众 ID3001 全屏 CarPlay
 
-**UI3.0 RC7.1.2 + V5** · Full 直装工具预发布　·　SW 3001 / HCN1.1.153 / skin1
+**UI3.0 RC7.1.2 + V5** · Full 完整直装包预发布　·　SW 3001 / HCN1.1.153 / skin1
 
 **抖音号**　`zxm_3666`　·　**需要商店版，请联系 NULL 大神。**
 
 CarPlay 以 **1560 × 700** 全屏显示。右挥可调出原车侧栏，左挥或移开手即可收起。地图和音乐分屏保留原有比例。
 
-[版本选择](#版本选择) · [下载工具](#下载前请确认) · [新版功能](#新版功能) · [界面预览](#界面预览) · [功能与操作](#功能与操作) · [验证范围](#验证范围) · [感谢与支持](#感谢与支持)
+[版本选择](#版本选择) · [下载安装包](#下载前请确认) · [新版功能](#新版功能) · [界面预览](#界面预览) · [功能与操作](#功能与操作) · [验证范围](#验证范围) · [感谢与支持](#感谢与支持)
 
 > [!WARNING]
 > **操作不当可能导致车机无法启动（变砖）。没有车机部署和恢复经验，禁止操作。**
@@ -17,11 +17,11 @@ CarPlay 以 **1560 × 700** 全屏显示。右挥可调出原车侧栏，左挥�
 
 ## 版本选择
 
-**先看车机当前状态，再选工具。** GitHub 公开提供电脑端程序和指南。安装还需要与所选版本匹配的专用数据包和签名，两者均不公开。仅凭 GitHub 下载的文件无法安装。
+**原厂未改的 3001 车机**可下载 [Mac 完整包](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/download/v3.0-rc7.1.2-full-rc2/VW-ID3001-RC7.1.2-V5-Full-macOS-Universal.zip) 或 [Windows 完整包](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/download/v3.0-rc7.1.2-full-rc2/VW-ID3001-RC7.1.2-V5-Full-Windows-x64.zip)。每个平台只需一个 ZIP，已含安装器、数据包、签名和安装回滚指南。无需旧版或另取配对文件。仍需本车已授权的 SSH 管理权限并通过原厂预检。
 
 | 车机当前状态 | 应选版本 | 未保留试装或主动回滚后 |
 | --- | --- | --- |
-| 出厂未改，且符合上方固件和皮肤要求 | [Full 直装工具 · 预发布](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/tag/v3.0-rc7.1.2-full-tools-rc1)，仅通过离线测试 | 尝试恢复原厂启动入口和原厂布局 |
+| 出厂未改，且符合上方固件和皮肤要求 | [Full 完整直装包 · 预发布](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/tag/v3.0-rc7.1.2-full-rc2)，仅通过离线测试 | 尝试恢复原厂启动入口和原厂布局 |
 | 已配对并常驻 RC7.1.1，使用原厂底部音量条 | [增量升级工具 · 已实车验证](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/tag/v3.0-rc7.1.2-tools) | 恢复 RC7.1.1，保留全屏 |
 | 已常驻 RC7.1.2 + V5 | 无需重装，继续使用安装时的工具 | 以原安装路径为准 |
 | 其他改装、试装中或版本不明 | 先核对安装记录，勿覆盖 | 勿混用恢复盘或脚本 |
@@ -42,26 +42,26 @@ Full 沿用 RC7.1.2 + V5 的界面。变化集中在首次安装、备份与回�
 
 仅在本人拥有或获准维护的车机上使用。需要已授权的 SSH 连接、核实过的主机指纹和现场恢复条件。全程停车挂 P 挡、保持供电稳定，结束导航与通话、暂停播放并断开投屏。
 
-### Full 直装工具 · 预发布
+### Full 完整直装包 · 预发布
 
-[发布页](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/tag/v3.0-rc7.1.2-full-tools-rc1) · [文件校验表](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/download/v3.0-rc7.1.2-full-tools-rc1/SHA256SUMS.txt) · [测试范围](docs/full/Tests.md)
+[发布页](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/tag/v3.0-rc7.1.2-full-rc2) · [文件校验表](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/download/v3.0-rc7.1.2-full-rc2/SHA256SUMS.txt) · [测试范围](docs/full/Tests.md)
 
 | 平台 | 电脑端下载 | 安装与回滚 | 运行环境 |
 |---|---|---|---|
-| macOS · Apple 芯片及 Intel | [Mac 工具 ZIP](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/download/v3.0-rc7.1.2-full-tools-rc1/VW-ID3001-RC7.1.2-V5-Full-Tools-macOS-Universal.zip) | [Mac 指南](docs/full/Mac.md) | Python 3.12+、系统 OpenSSH、en0 直连 |
-| Windows x64 | [Windows 工具 ZIP](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/download/v3.0-rc7.1.2-full-tools-rc1/VW-ID3001-RC7.1.2-V5-Full-Tools-Windows-x64.zip) | [Windows 指南](docs/full/Windows.md) | 64 位 Python 3.13+、PowerShell、系统 OpenSSH |
+| macOS · Apple 芯片及 Intel | [Mac 完整包](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/download/v3.0-rc7.1.2-full-rc2/VW-ID3001-RC7.1.2-V5-Full-macOS-Universal.zip) | [Mac 指南](docs/full/Mac.md) | Python 3.12+、系统 OpenSSH、en0 直连 |
+| Windows x64 | [Windows 完整包](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/download/v3.0-rc7.1.2-full-rc2/VW-ID3001-RC7.1.2-V5-Full-Windows-x64.zip) | [Windows 指南](docs/full/Windows.md) | 64 位 Python 3.13+、PowerShell、系统 OpenSSH |
 
-1. 校验并解压工具 ZIP。可用 `--help` 查看命令。GitHub 自动生成的 Source code 仅含仓库文档。
-2. 另有本版专用 `Full712.zip` 和 `Full712.zip.sig` 时，将这两个文件原样放在工具旁。没有这两份文件请到此为止。
+1. 对照校验表核对平台 ZIP，解压外层，打开包内 `README.md`。保留程序旁的 `Full712.zip` 和 `Full712.zip.sig` 原样。GitHub 自动生成的 Source code 只含仓库文档和预览。
+2. 已下载上一次 Full Tools RC1 的用户也可单独补齐 [Full712.zip](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/download/v3.0-rc7.1.2-full-rc2/Full712.zip) 和 [Full712.zip.sig](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/download/v3.0-rc7.1.2-full-rc2/Full712.zip.sig)。两版使用相同的安装器和签名。不要混用增量版。
 3. 按平台指南执行 `files` 离线验签。成功后也需通过原厂预检。Full 使用 `install` 启动一次试装，确认效果后才使用 `retain`。不要套用增量版的 `trial` 命令。
 
 ### RC7.1.1 增量升级工具
 
-适用于已配对的 RC7.1.1 原厂底部音量条常驻版。只使用 `RC712.zip` 及其签名和同版电脑工具。[发布页](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/tag/v3.0-rc7.1.2-tools) · [Mac 指南](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/download/v3.0-rc7.1.2-tools/Mac.md) · [Windows 指南](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/download/v3.0-rc7.1.2-tools/Windows.md) · [文件校验表](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/download/v3.0-rc7.1.2-tools/SHA256SUMS.txt)
+适用于已配对的 RC7.1.1 原厂底部音量条常驻版。该工具另需本车的配对文件，不随 Full 提供。只使用 `RC712.zip` 及其签名和同版电脑工具。[发布页](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/tag/v3.0-rc7.1.2-tools) · [Mac 指南](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/download/v3.0-rc7.1.2-tools/Mac.md) · [Windows 指南](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/download/v3.0-rc7.1.2-tools/Windows.md) · [文件校验表](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/download/v3.0-rc7.1.2-tools/SHA256SUMS.txt)
 
 ## 使用前请阅读
 
-大众 ID3001 全屏 CarPlay 是由一二三亖本人开发和维护的**闭源项目**。
+大众 ID3001 全屏 CarPlay 是由一二三亖本人开发和维护的**闭源项目**。Full 随包提供安装、运行和恢复所需的可读脚本，开发工程不公开。
 
 - **程序授权**　仅供个人非商业使用。未经作者事先书面授权，禁止商业销售、付费分发、捆绑销售或用于收费安装、代刷等服务。
 - **文档授权**　公开说明和安装指南采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)。该许可不适用于程序。详见[程序与文档授权条款](LICENSE)。
@@ -111,7 +111,7 @@ Full 沿用 RC7.1.2 + V5 的界面。变化集中在首次安装、备份与回�
 
 ## 验证范围
 
-**Full 直装工具**已完成模拟安装、中断恢复及回滚检查。在 Apple 芯片 Mac 上验证了工具和专用数据签名。Windows 为交叉编译和模拟，Intel Mac 仅核对架构。[完整验证说明](docs/full/Tests.md)
+**Full 完整直装包**已完成模拟安装、中断恢复及回滚检查。在 Apple 芯片 Mac 上验证了完整包的离线验签。Windows 为交叉编译和模拟，Intel Mac 仅核对架构。[完整验证说明](docs/full/Tests.md)
 
 **增量版**在已配对设备上的验证结果如下。
 

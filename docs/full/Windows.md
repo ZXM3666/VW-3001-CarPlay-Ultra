@@ -1,9 +1,9 @@
-# RC7.1.2 + V5 Full · Windows 直装工具
+# RC7.1.2 + V5 Full · Windows 完整直装包
 
-**一二三亖** · [工具预发布](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/tag/v3.0-rc7.1.2-full-tools-rc1) · [下载 Windows ZIP](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/download/v3.0-rc7.1.2-full-tools-rc1/VW-ID3001-RC7.1.2-V5-Full-Tools-Windows-x64.zip) · [SHA-256](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/download/v3.0-rc7.1.2-full-tools-rc1/SHA256SUMS.txt)
+**一二三亖** · [完整包预发布](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/tag/v3.0-rc7.1.2-full-rc2) · [下载 Windows ZIP](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/download/v3.0-rc7.1.2-full-rc2/VW-ID3001-RC7.1.2-V5-Full-Windows-x64.zip) · [SHA-256](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/download/v3.0-rc7.1.2-full-rc2/SHA256SUMS.txt)
 
 > [!WARNING]
-> **Full 仅通过离线测试，未在原厂车机上试装。** 公开包提供电脑端程序和文档，不含专用安装数据及签名。第 1 步可以离线检查工具，第 2 步起需要连接车机，第 4 步会写入。原厂 HMI 异常可能触发重启。没有部署和现场恢复经验请勿操作。
+> **Full 仅通过离线测试，未在原厂车机上试装。** 本平台 ZIP 已含程序、安装数据和签名。第 1 步可以离线检查工具，第 2 步起需要连接车机，第 4 步会写入。原厂 HMI 异常可能触发重启。没有部署和现场恢复经验请勿操作。
 
 [验证范围](https://github.com/ZXM3666/VW-ID3001-CarPlay/blob/main/docs/full/Tests.md) · [风险与恢复](https://github.com/ZXM3666/VW-ID3001-CarPlay/blob/main/DISCLAIMER.md) · [来源说明](https://github.com/ZXM3666/VW-ID3001-CarPlay/blob/main/NOTICE.md)
 
@@ -17,34 +17,34 @@
 Add-WindowsCapability -Online -Name OpenSSH.Client~~~~0.0.1.0
 ```
 
-其余命令用普通 PowerShell 执行。把本版工具 ZIP 放入用户下载目录，按实际情况调整第一行。执行前将 Get-FileHash 输出与随发布提供的 SHA256SUMS.txt 核对。目标文件夹必须尚未存在。
+其余命令用普通 PowerShell 执行。把本版完整包 ZIP 放入用户下载目录，按实际情况调整第一行。执行前将 Get-FileHash 输出与随发布提供的 SHA256SUMS.txt 核对。目标文件夹必须尚未存在。
 
 ```powershell
 Set-Location "$HOME\Downloads"
-Get-FileHash -Algorithm SHA256 ".\VW-ID3001-RC7.1.2-V5-Full-Tools-Windows-x64.zip"
+Get-FileHash -Algorithm SHA256 ".\VW-ID3001-RC7.1.2-V5-Full-Windows-x64.zip"
 ```
 
 校验一致后解压。
 
 ```powershell
-if (Test-Path ".\VW-ID3001-RC7.1.2-V5-Full-Tools-Windows-x64") { throw "Use a fresh directory" }
-Expand-Archive -LiteralPath ".\VW-ID3001-RC7.1.2-V5-Full-Tools-Windows-x64.zip" -DestinationPath .
-Set-Location ".\VW-ID3001-RC7.1.2-V5-Full-Tools-Windows-x64"
+if (Test-Path ".\VW-ID3001-RC7.1.2-V5-Full-Windows-x64") { throw "Use a fresh directory" }
+Expand-Archive -LiteralPath ".\VW-ID3001-RC7.1.2-V5-Full-Windows-x64.zip" -DestinationPath .
+Set-Location ".\VW-ID3001-RC7.1.2-V5-Full-Windows-x64"
 py -3 --version
 ssh -V
 ```
 
 若没有 py，可用 python --version。工具使用系统 OpenSSH 客户端和 Windows PowerShell 的 Find-NetRoute 与 Get-NetAdapter。
 
-解压工具包后可运行 `.\vw-install.exe --help` 查看命令。此时不会连接车机。
+解压外层 ZIP 后可运行 `.\vw-install.exe --help` 查看命令。此时不会连接车机。
 
-**没有专用文件请在这里停止。** 若已获得匹配的 `Full712.zip` 与 `Full712.zip.sig`，将两者原样放在程序旁边。不要解压 Full712.zip，不要使用增量版 RC712.zip、其他版本的签名或 GitHub 自动生成的 Source code。随后运行本地验签。
+**仅解压外层 ZIP。** 当前目录应有安装器、`Full712.zip` 和 `Full712.zip.sig`。不要解压内层数据包。若缺失文件，重新下载对应平台完整包，勿混用增量版或 GitHub 自动生成的 Source code。以下命令只在电脑验签。
 
 ```powershell
 .\vw-install.exe files
 ```
 
-应同时出现 `SIGNATURE OK` 和 `Full712 local checks passed`。程序随包校验 Ed25519 数据签名。系统拦截、签名错误、文件不完整时停止，不关闭安全设置。后续操作始终在本目录执行。每次只跑当前步骤，失败时不要执行下一步。
+应同时出现 `SIGNATURE OK` 和 `Full712 local checks passed`。安装器用内置公钥验证 Full712.zip 的 Ed25519 签名。此签名不代表 Apple 公证或 Windows 发布者认证。系统拦截、签名错误、文件不完整时停止，不关闭安全设置。后续操作始终在本目录执行。每次只跑当前步骤，失败时不要执行下一步。
 
 ## 2. 仅限获准的停车实测环境
 
@@ -170,4 +170,4 @@ Write-Output 'Recovery key verified'
 
 ## 许可
 
-工具为闭源程序，仅供个人非商业使用。本文由一二三亖维护，按 CC BY-NC-SA 4.0 共享。详见[项目许可](https://github.com/ZXM3666/VW-ID3001-CarPlay/blob/main/LICENSE)。
+开发工程不公开，随包提供安装、运行和恢复必需的脚本，仅供个人非商业使用。本文由一二三亖维护，按 CC BY-NC-SA 4.0 共享。详见[项目许可](https://github.com/ZXM3666/VW-ID3001-CarPlay/blob/main/LICENSE)。

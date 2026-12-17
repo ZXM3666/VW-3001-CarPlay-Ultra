@@ -1,9 +1,9 @@
-# RC7.1.2 + V5 Full · Mac 直装工具
+# RC7.1.2 + V5 Full · Mac 完整直装包
 
-**一二三亖** · [工具预发布](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/tag/v3.0-rc7.1.2-full-tools-rc1) · [下载 Mac ZIP](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/download/v3.0-rc7.1.2-full-tools-rc1/VW-ID3001-RC7.1.2-V5-Full-Tools-macOS-Universal.zip) · [SHA-256](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/download/v3.0-rc7.1.2-full-tools-rc1/SHA256SUMS.txt)
+**一二三亖** · [完整包预发布](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/tag/v3.0-rc7.1.2-full-rc2) · [下载 Mac ZIP](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/download/v3.0-rc7.1.2-full-rc2/VW-ID3001-RC7.1.2-V5-Full-macOS-Universal.zip) · [SHA-256](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/download/v3.0-rc7.1.2-full-rc2/SHA256SUMS.txt)
 
 > [!WARNING]
-> **Full 仅通过离线测试，未在原厂车机上试装。** 公开包提供电脑端程序和文档，不含专用安装数据及签名。第 1 步可以离线检查工具，第 2 步起需要连接车机，第 4 步会写入。原厂 HMI 异常可能触发重启。没有部署和现场恢复经验请勿操作。
+> **Full 仅通过离线测试，未在原厂车机上试装。** 本平台 ZIP 已含程序、安装数据和签名。第 1 步可以离线检查工具，第 2 步起需要连接车机，第 4 步会写入。原厂 HMI 异常可能触发重启。没有部署和现场恢复经验请勿操作。
 
 [验证范围](https://github.com/ZXM3666/VW-ID3001-CarPlay/blob/main/docs/full/Tests.md) · [风险与恢复](https://github.com/ZXM3666/VW-ID3001-CarPlay/blob/main/DISCLAIMER.md) · [来源说明](https://github.com/ZXM3666/VW-ID3001-CarPlay/blob/main/NOTICE.md)
 
@@ -11,18 +11,18 @@
 
 ## 1. 准备工具和离线验包
 
-适用于 Apple 芯片或 Intel Mac。安装 [Python 3.12 或更新版本](https://www.python.org/downloads/macos/)，使用系统 OpenSSH。将工具 ZIP 放入下载目录，打开终端。执行前将摘要与随发布提供的 SHA256SUMS.txt 核对。若 Finder 已自动解压，保留原 ZIP 以便核对。
+适用于 Apple 芯片或 Intel Mac。安装 [Python 3.12 或更新版本](https://www.python.org/downloads/macos/)，使用系统 OpenSSH。将完整包 ZIP 放入下载目录，打开终端。执行前将摘要与随发布提供的 SHA256SUMS.txt 核对。若 Finder 已自动解压，保留原 ZIP 以便核对。
 
 ```sh
 cd "$HOME/Downloads"
-shasum -a 256 "VW-ID3001-RC7.1.2-V5-Full-Tools-macOS-Universal.zip"
+shasum -a 256 "VW-ID3001-RC7.1.2-V5-Full-macOS-Universal.zip"
 ```
 
 若已有同名文件夹，请先换到空目录，避免混用。校验一致后解压。
 
 ```sh
-test ! -e "VW-ID3001-RC7.1.2-V5-Full-Tools-macOS-Universal" && ditto -x -k "VW-ID3001-RC7.1.2-V5-Full-Tools-macOS-Universal.zip" .
-cd "VW-ID3001-RC7.1.2-V5-Full-Tools-macOS-Universal"
+test ! -e "VW-ID3001-RC7.1.2-V5-Full-macOS-Universal" && ditto -x -k "VW-ID3001-RC7.1.2-V5-Full-macOS-Universal.zip" .
+cd "VW-ID3001-RC7.1.2-V5-Full-macOS-Universal"
 chmod u+x ./vw-install
 python3.12 --version
 ssh -V
@@ -30,15 +30,15 @@ ssh -V
 
 使用较新 Python 时可用 python3 --version。工具识别 en0 直连热点，其他网卡会被拒绝。
 
-解压工具包后可运行 `./vw-install --help` 查看命令。此时不会连接车机。
+解压外层 ZIP 后可运行 `./vw-install --help` 查看命令。此时不会连接车机。
 
-**没有专用文件请在这里停止。** 若已获得匹配的 `Full712.zip` 与 `Full712.zip.sig`，将两者原样放在程序旁边。不要解压 Full712.zip，不要使用增量版 RC712.zip、其他版本的签名或 GitHub 自动生成的 Source code。随后运行本地验签。
+**仅解压外层 ZIP。** 当前目录应有安装器、`Full712.zip` 和 `Full712.zip.sig`。不要解压内层数据包。若缺失文件，重新下载对应平台完整包，勿混用增量版或 GitHub 自动生成的 Source code。以下命令只在电脑验签。
 
 ```sh
 ./vw-install files
 ```
 
-应同时出现 `SIGNATURE OK` 和 `Full712 local checks passed`。程序随包校验 Ed25519 数据签名。系统拦截、签名错误、文件不完整时停止，不关闭安全设置。后续操作始终在本目录执行。每次只跑当前步骤，失败时不要执行下一步。
+应同时出现 `SIGNATURE OK` 和 `Full712 local checks passed`。安装器用内置公钥验证 Full712.zip 的 Ed25519 签名。此签名不代表 Apple 公证或 Windows 发布者认证。系统拦截、签名错误、文件不完整时停止，不关闭安全设置。后续操作始终在本目录执行。每次只跑当前步骤，失败时不要执行下一步。
 
 ## 2. 仅限获准的停车实测环境
 
@@ -162,4 +162,4 @@ test -d "$U" && test ! -e "$U/UI3SAFE5.KEY" && cp -n "$B/UI3SAFE5.KEY" "$U/UI3SA
 
 ## 许可
 
-工具为闭源程序，仅供个人非商业使用。本文由一二三亖维护，按 CC BY-NC-SA 4.0 共享。详见[项目许可](https://github.com/ZXM3666/VW-ID3001-CarPlay/blob/main/LICENSE)。
+开发工程不公开，随包提供安装、运行和恢复必需的脚本，仅供个人非商业使用。本文由一二三亖维护，按 CC BY-NC-SA 4.0 共享。详见[项目许可](https://github.com/ZXM3666/VW-ID3001-CarPlay/blob/main/LICENSE)。
