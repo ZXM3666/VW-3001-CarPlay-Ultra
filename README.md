@@ -1,7 +1,7 @@
 # 大众 ID3001 全屏 CarPlay
 
 **UI3.0 RC7.1.2 + V5**　·　SW 3001 / HCN1.1.153 / skin1  
-**抖音号**　`zxm_3666`
+**抖音号**　`zxm_3666`　·　**需要商店版，请联系 NULL 大神。**
 
 CarPlay 以 **1560 × 700** 全屏显示。右挥可调出原车侧栏，左挥或移开手即可收起。地图和音乐分屏保留原有比例。
 
@@ -29,8 +29,6 @@ CarPlay 以 **1560 × 700** 全屏显示。右挥可调出原车侧栏，左挥�
 ## 下载前请确认
 
 **部署前必须先开启车机 SSH**，并确认电脑已获授权、主机指纹正确。仅限本人拥有或获准维护的设备。第三方项目参考 [vw-id-headunit-lab/icas3-agl-root](https://github.com/vw-id-headunit-lab/icas3-agl-root)。开启 SSH 后仍需满足本版的配对和版本要求。
-
-**需要商店版，请联系 NULL 大神。**
 
 [打开 RC7.1.2 + V5 发布页](https://github.com/hbiszxm/VW-ID3001-CarPlay/releases/tag/v3.0-rc7.1.2-tools) · [文件校验表](https://github.com/hbiszxm/VW-ID3001-CarPlay/releases/download/v3.0-rc7.1.2-tools/SHA256SUMS.txt) · [旧版 RC7.1 工具](https://github.com/hbiszxm/VW-ID3001-CarPlay/releases/tag/v3.0-rc7.1-tools)
 
