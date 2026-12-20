@@ -1,10 +1,12 @@
 # 大众 ID3001 全屏 CarPlay
 
-**UI3.0 RC7.1.2 + V5 · Full RC2 全量直装包（预发布）**　·　SW 3001 / HCN1.1.153 / skin1
+**RC7.1.2 + V5 + A5.2.12 · Ultra Full RC1 全量直装包（预发布）**　·　SW 3001 / HCN1.1.153 / skin1
 
 **抖音号**　`zxm_3666`　·　**需要商店版，请联系 NULL 大神。**
 
-CarPlay 以 **1560 × 700** 全屏显示。右挥可调出原车侧栏，左挥或移开手即可收起。地图和音乐分屏保留原有比例。
+CarPlay 以 **1560 × 700** 全屏显示。点左侧白色风扇，可在投屏上打开空调和行驶数据。右挥可调出原车侧栏，左挥或移开手即可收起。
+
+Ultra 是本项目代号。车机在常规 CarPlay 画面上绘制浮窗，与 Apple 官方 CarPlay Ultra 无关。
 
 [全量包与安装教程](#全量包与安装教程) · [新版功能](#新版功能) · [界面预览](#界面预览) · [功能与操作](#功能与操作) · [验证范围](#验证范围) · [感谢与支持](#感谢与支持)
 
@@ -13,22 +15,28 @@ CarPlay 以 **1560 × 700** 全屏显示。右挥可调出原车侧栏，左挥�
 **按电脑系统下载一个 ZIP 即可。** 包内已有安装器、安装数据、签名和完整教程，无需另行下载组件。
 
 > [!WARNING]
-> **仅适用于原厂未改的 SW 3001 / HCN1.1.153 / skin1。** 已改装或版本不明的车机请勿覆盖安装。全量直装和回滚仅通过离线测试，尚未在原厂车机上实测。操作不当可能导致车机无法启动。没有部署和现场恢复经验请勿操作。
+> **仅适用于 SW 3001 / HCN1.1.153 / skin1。** 原厂文件匹配后可直装。仅修改过 `viewhandler.jar` 的车机先看教程第 3B 节。其他改装、版本不明或已安装 A5.2.12 增量版的车机请勿叠装。全量直装和回滚仅通过离线测试，尚未在原厂车机上实测。操作不当可能导致车机无法启动。没有部署和现场恢复经验请勿操作。
 
 | 电脑系统 | 全量安装包 | 完整安装教程 | 运行环境 |
 |---|---|---|---|
-| macOS · Apple 芯片及 Intel | [Mac 完整包](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/download/v3.0-rc7.1.2-full-rc2/VW-ID3001-RC7.1.2-V5-Full-macOS-Universal.zip) | [Mac 安装、验证与回滚](docs/full/Mac.md) | Python 3.12+、系统 OpenSSH、en0 直连 |
-| Windows x64 | [Windows 完整包](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/download/v3.0-rc7.1.2-full-rc2/VW-ID3001-RC7.1.2-V5-Full-Windows-x64.zip) | [Windows 安装、验证与回滚](docs/full/Windows.md) | 64 位 Python 3.13+、PowerShell、系统 OpenSSH |
+| macOS · Apple 芯片及 Intel | [Mac 完整包](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/download/v3.0-ultra-a5.2.12-full-rc1/VW3001-Ultra-RC712-V5-A5212-Full-RC1-macOS-Universal.zip) | [Mac 安装、验证与回滚](docs/full/Mac.md) | Python 3.12+、系统 OpenSSH、en0 直连 |
+| Windows x64 | [Windows 完整包](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/download/v3.0-ultra-a5.2.12-full-rc1/VW3001-Ultra-RC712-V5-A5212-Full-RC1-Windows-x64.zip) | [Windows 安装、验证与回滚](docs/full/Windows.md) | 64 位 Python 3.13+、PowerShell、系统 OpenSSH |
 
-[Full RC2 发布页](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/tag/v3.0-rc7.1.2-full-rc2) · [SHA-256 校验表](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/download/v3.0-rc7.1.2-full-rc2/SHA256SUMS.txt) · [测试范围](docs/full/Tests.md)
+[Ultra Full RC1 发布页](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/tag/v3.0-ultra-a5.2.12-full-rc1) · [SHA-256 校验表](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/download/v3.0-ultra-a5.2.12-full-rc1/SHA256SUMS.txt) · [测试范围](docs/full/Tests.md)
 
 **安装前**　仅在本人拥有或获准维护的车机上使用。需已授权的 SSH 管理权限、核实过的主机指纹和现场恢复条件。全程停车挂 P 挡、保持供电稳定，结束导航与通话，停止播放并断开投屏。
 
 1. **验包**　核对平台 ZIP 的 SHA-256，只解压外层。打开包内 `README.md`，保留安装器旁的 `Full712.zip` 和 `Full712.zip.sig` 原样。按教程执行 `files` 离线验签。
-2. **预检与试装**　按教程执行 `status` 和 `check`。只有预检返回 `FACTORY READY` 才继续。试装会自动备份。首次重启前请按教程制作并校验本次恢复盘。
+2. **预检与试装**　依次执行 `status`、`backup` 和 `check`。只有预检返回 `FACTORY READY` 才继续。试装会自动备份。首次重启前请按教程制作并校验本次恢复盘。
 3. **验证与回滚**　重启后执行 `verify`，确认画面和触摸正常后再决定是否常驻。未保留时，下次正常启动会尝试恢复原厂入口。主动回滚见对应教程第 7 节。
 
 ## 新版功能
+
+**空调与行驶数据**　点白色风扇打开浮窗，选择纯空调或车况双栏，布局会自动记忆。点车速数字可切换四种表盘。点左上角 × 关闭，或点左侧应用图标直接返回对应应用。右挥调出原车侧栏时，浮窗保留在下层。
+
+**座椅加热**　支持的前排座椅可分别按关 → 1 → 2 → 3 → 关循环。打开座椅自动加热后可选低、中、高。空调操作会实际更改车辆设置，功能以原车配置和回读为准。
+
+**单独恢复原厂布局**　若备份检查仅发现 `viewhandler.jar` 改动，其他条件也通过，可按第 3B 节使用随包原厂对照件恢复。恢复会移除旧布局修改，须重启并重新验证。原厂机跳过此步骤。
 
 **V5 顶部音量条**　播放音乐时调节音量，顶部显示双音符。导航提示正在播报时调节，图标切换为方格旗。播报结束后再调音乐，图标切回双音符。静音时对应图标带斜线。仅打开地图不会切换音量通道。首次播放前也可显示提示，能否调节及上次音量的恢复仍由原车管理。
 
@@ -62,6 +70,7 @@ CarPlay 以 **1560 × 700** 全屏显示。右挥可调出原车侧栏，左挥�
 
 | 功能 | 操作及预期效果 |
 |---|---|
+| 空调与车况 | 白色风扇打开面板，可切换常用、送风、加热和智能，查看车速、续航、电量和电耗 |
 | 全屏显示 | 从 App-Connect 选择 iPhone，地图和应用铺满屏幕，左右边缘可触控 |
 | 图标与分屏 | 自动请求 304 × 136 毫米的显示区域，调整图标大小及地图、音乐卡片排列 |
 | 手势侧栏 | 右挥显示宽 195 像素的原车栏，左挥或移开手后收起 |
@@ -83,13 +92,13 @@ CarPlay 以 **1560 × 700** 全屏显示。右挥可调出原车侧栏，左挥�
 
 ## 版本说明
 
-全量包使用外置布局 `ui3-rc712.jar`，更新启动入口 `/vw/hmiroot.sh`，保留原厂 `MIBHMI` 和 `viewhandler.jar`。
+全量包使用外置布局 `ui3-clima5212.jar`，更新启动入口 `/vw/hmiroot.sh`。原厂直装保留原厂 `MIBHMI` 和 `viewhandler.jar`。仅第 3B 节的独立恢复会替换已改动的 `viewhandler.jar`。
 
-回滚后正常重启，再用 `verify` 确认 `FACTORY VERIFIED`。回滚恢复原厂启动入口和布局选择，保留用户设置、手机配对及未启用的备份。
+回滚后正常重启，再用 `verify` 确认 `FACTORY VERIFIED`。回滚恢复原厂启动入口和布局选择，保留用户设置、手机配对及未启用的备份。不会重装原有第三方改件，也不会还原空调或座椅设置。
 
 ## 验证范围
 
-**Full 完整直装包**已完成模拟安装、中断恢复及回滚检查。在 Apple 芯片 Mac 上验证了完整包的离线验签。Windows 为交叉编译和模拟，Intel Mac 仅核对架构。[完整验证说明](docs/full/Tests.md)
+**Ultra Full RC1**已完成模拟安装、中断恢复及回滚检查。在 Apple 芯片 Mac 上验证了完整包的离线验签。Windows 为交叉编译和模拟，Intel Mac 仅核对架构。A5.2.12 增量版的历史实测不能替代本整合包的原厂直装验证。[完整验证说明](docs/full/Tests.md)
 
 ## 免责声明
 
