@@ -1,46 +1,67 @@
 # 大众 ID3001 全屏 CarPlay
 
-**RC7.1.2 + V5 + A5.2.12 · Ultra Full RC1 全量直装包（预发布）**　·　SW 3001 / HCN1.1.153 / skin1
+**Ultra Full RC2 · RC7.1.2 + V6 + A5.2.12**　｜　SW 3001 / HCN1.1.153 / skin1　｜　**预发布**
 
-**抖音号**　`zxm_3666`　·　**需要商店版，请联系 NULL 大神。**
+**一二三亖**　·　抖音号 `zxm_3666`
 
-CarPlay 以 **1560 × 700** 全屏显示。点左侧白色风扇，可在投屏上打开空调和行驶数据。右挥可调出原车侧栏，左挥或移开手即可收起。
+在 **1560 × 700** 全屏 CarPlay 里，点左侧白色风扇就能调空调、查看续航和电耗。想把空间留给空调，点「隐藏车况」即可。**本次更新把顶部音量条加长、加宽，每个原车音量步进对应一格。**
 
-Ultra 是本项目代号。车机在常规 CarPlay 画面上绘制浮窗，与 Apple 官方 CarPlay Ultra 无关。
+[下载与安装](#全量包与安装教程) · [V6 分段音量条](#v6-分段音量条) · [五张实车图解](docs/Guide.md) · [功能与操作](#功能与操作) · [验证范围](#验证范围) · [感谢与支持](#感谢与支持)
 
-[全量包与安装教程](#全量包与安装教程) · [新版功能](#新版功能) · [界面预览](#界面预览) · [功能与操作](#功能与操作) · [验证范围](#验证范围) · [感谢与支持](#感谢与支持)
+[![车况与空调双栏，左侧显示车速、续航、电量和电耗，右侧可调温度与风量](docs/images/preview/ultra-dashboard.jpg)](docs/images/ultra-dashboard.jpg)
+
+*车况与空调同屏，点击图片查看高清图。实拍照片记录了早期界面，RC2 的关闭键 × 已移至左上角。Ultra 是项目代号，浮窗由车机绘制，与 Apple 官方 CarPlay Ultra 无关。*
 
 ## 全量包与安装教程
 
 **按电脑系统下载一个 ZIP 即可。** 包内已有安装器、安装数据、签名和完整教程，无需另行下载组件。
 
 > [!WARNING]
-> **仅适用于 SW 3001 / HCN1.1.153 / skin1。** 原厂文件匹配后可直装。仅修改过 `viewhandler.jar` 的车机先看教程第 3B 节。其他改装、版本不明或已安装 A5.2.12 增量版的车机请勿叠装。全量直装和回滚仅通过离线测试，尚未在原厂车机上实测。操作不当可能导致车机无法启动。没有部署和现场恢复经验请勿操作。
+> **仅适用于 SW 3001 / HCN1.1.153 / skin1。** 原厂文件匹配后可直装。仅修改过 `viewhandler.jar` 的车机先看教程第 3B 节。已装全屏、旧版全量包、增量版或其他改装的车机请勿覆盖安装。全量直装和回滚仅通过离线测试，尚未在原厂车机上实测。操作不当可能导致车机无法启动。没有部署和现场恢复经验请勿操作。
 
 | 电脑系统 | 全量安装包 | 完整安装教程 | 运行环境 |
 |---|---|---|---|
-| macOS · Apple 芯片及 Intel | [Mac 完整包](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/download/v3.0-ultra-a5.2.12-full-rc1/VW3001-Ultra-RC712-V5-A5212-Full-RC1-macOS-Universal.zip) | [Mac 安装、验证与回滚](docs/full/Mac.md) | Python 3.12+、系统 OpenSSH、en0 直连 |
-| Windows x64 | [Windows 完整包](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/download/v3.0-ultra-a5.2.12-full-rc1/VW3001-Ultra-RC712-V5-A5212-Full-RC1-Windows-x64.zip) | [Windows 安装、验证与回滚](docs/full/Windows.md) | 64 位 Python 3.13+、PowerShell、系统 OpenSSH |
+| macOS · Apple 芯片及 Intel | [Mac 完整包](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/download/v3.0-ultra-a5.2.12-full-rc2/VW3001-Ultra-RC712-V6-A5212-Full-RC2-macOS-Universal.zip) | [Mac 安装、验证与回滚](docs/full/Mac.md) | Python 3.12+、系统 OpenSSH、en0 直连 |
+| Windows 10/11 x64 | [Windows 完整包](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/download/v3.0-ultra-a5.2.12-full-rc2/VW3001-Ultra-RC712-V6-A5212-Full-RC2-Windows-x64.zip) | [Windows 安装、验证与回滚](docs/full/Windows.md) | 64 位 Python 3.13+、PowerShell、系统 OpenSSH |
 
-[Ultra Full RC1 发布页](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/tag/v3.0-ultra-a5.2.12-full-rc1) · [SHA-256 校验表](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/download/v3.0-ultra-a5.2.12-full-rc1/SHA256SUMS.txt) · [测试范围](docs/full/Tests.md)
+[Ultra Full RC2 发布页](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/tag/v3.0-ultra-a5.2.12-full-rc2) · [SHA-256 校验表](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/download/v3.0-ultra-a5.2.12-full-rc2/SHA256SUMS.txt) · [测试范围](docs/full/Tests.md)
 
 **安装前**　仅在本人拥有或获准维护的车机上使用。需已授权的 SSH 管理权限、核实过的主机指纹和现场恢复条件。全程停车挂 P 挡、保持供电稳定，结束导航与通话，停止播放并断开投屏。
 
-1. **验包**　核对平台 ZIP 的 SHA-256，只解压外层。打开包内 `README.md`，保留安装器旁的 `Full712.zip` 和 `Full712.zip.sig` 原样。按教程执行 `files` 离线验签。
+1. **验包**　核对平台 ZIP 的 SHA-256，只解压外层。打开包内 `README.md`，保留安装器旁的 `Full712.zip` 和 `Full712.zip.sig` 原样。按教程执行 `files` 离线验签。GitHub 自动生成的 Source code 仅含公开文档与图片。
 2. **预检与试装**　依次执行 `status`、`backup` 和 `check`。只有预检返回 `FACTORY READY` 才继续。试装会自动备份。首次重启前请按教程制作并校验本次恢复盘。
 3. **验证与回滚**　重启后执行 `verify`，确认画面和触摸正常后再决定是否常驻。未保留时，下次正常启动会尝试恢复原厂入口。主动回滚见对应教程第 7 节。
 
-## 新版功能
+## V6 分段音量条
 
-**空调与行驶数据**　点白色风扇打开浮窗，选择纯空调或车况双栏，布局会自动记忆。点车速数字可切换四种表盘。点左上角 × 关闭，或点左侧应用图标直接返回对应应用。右挥调出原车侧栏时，浮窗保留在下层。
+**短按一次，变化一格。** 下图从上到下是同一音源从四格调到五格。顶部浮窗为 592 × 92 像素，分段轨道为 456 × 16 像素。段数取决于当前音源的范围和步长，媒体和导航的总格数可以不同。V6 只改变显示，音量调节仍由原车处理。
 
-**座椅加热**　支持的前排座椅可分别按关 → 1 → 2 → 3 → 关循环。打开座椅自动加热后可选低、中、高。空调操作会实际更改车辆设置，功能以原车配置和回读为准。
+![短按加号前后，白色音量段从四格增加到五格](docs/images/volume-v6-step.png)
+
+播放音乐时显示双音符，导航正在播报时显示方格旗，其他通道使用扬声器。静音时图标带斜线。仅打开地图不会切换到导航音量。停止调节约两秒后，音量条淡出。
+
+![V6 离线预览，媒体、导航播报及两种静音状态](docs/images/volume-v6-channels.png)
+
+*两张音量图为离线渲染。独立增量版已实车确认短按一格，RC2 全量安装和回滚仍只完成离线验证。*
+
+## 空调与车况实拍
+
+点左侧白色风扇进入。点左上角 **×** 收起浮窗，空调会保持当前设置。要关空调，请点面板里的「电源」。点左侧应用图标可切回对应应用。右挥调出原车侧栏时，浮窗保留在下层。
+
+| 常用 · 选座位，调温度和风量 | 送风 · 选风向和送风强度 |
+|---|---|
+| [![常用页的温度、风量和座位选择](docs/images/preview/ultra-climate.jpg)](docs/images/ultra-climate.jpg) | [![送风页的九个选项](docs/images/preview/ultra-airflow.jpg)](docs/images/ultra-airflow.jpg) |
+| **加热 · 手动挡位与自动强度** | **智能 · 除雾、换气与分区** |
+| [![主驾手动三挡与自动高挡](docs/images/preview/ultra-heating.jpg)](docs/images/ultra-heating.jpg) | [![智能除雾、换新风、快速制冷制热和分区](docs/images/preview/ultra-smart.jpg)](docs/images/ultra-smart.jpg) |
+
+**[查看五张实车图和逐项操作说明](docs/Guide.md)**　·　点击表格图片查看高清图。功能随车辆配置和原车回读变化，操作会改变实际车辆设置。
+
+- **座椅加热**　上排主副驾分别按关 → 1 → 2 → 3 → 关循环。中间长条开启自动加热后，再从下排选择低、中、高。
+- **车况仪表**　点「显示车况」切回双栏。点车速数字轮换四款表盘，点平均电耗区域切换统计周期。再次打开时会记住布局和表盘。
+
+## 安装与显示细节
 
 **单独恢复原厂布局**　若备份检查仅发现 `viewhandler.jar` 改动，其他条件也通过，可按第 3B 节使用随包原厂对照件恢复。恢复会移除旧布局修改，须重启并重新验证。原厂机跳过此步骤。
-
-**V5 顶部音量条**　播放音乐时调节音量，顶部显示双音符。导航提示正在播报时调节，图标切换为方格旗。播报结束后再调音乐，图标切回双音符。静音时对应图标带斜线。仅打开地图不会切换音量通道。首次播放前也可显示提示，能否调节及上次音量的恢复仍由原车管理。
-
-![V5 顶部音量条的音频、导航播报及两种静音状态](docs/images/volume-v5.png)
 
 **显示比例自动修正**　开机时先请求 304 × 136 毫米的显示尺寸。参数生效且交接成功后，由车机界面程序的 Java 后台线程继续检查，早期守护进程退出。交接未完成时保留原守护。手机提前连接时，程序会等待合适的空闲时机，减少图标偏大、分屏排列变化的问题。
 
@@ -70,6 +91,7 @@ Ultra 是本项目代号。车机在常规 CarPlay 画面上绘制浮窗，与 A
 
 | 功能 | 操作及预期效果 |
 |---|---|
+| V6 音量条 | 短按音量键观察分段变化，分别检查媒体、导航播报与静音 |
 | 空调与车况 | 白色风扇打开面板，可切换常用、送风、加热和智能，查看车速、续航、电量和电耗 |
 | 全屏显示 | 从 App-Connect 选择 iPhone，地图和应用铺满屏幕，左右边缘可触控 |
 | 图标与分屏 | 自动请求 304 × 136 毫米的显示区域，调整图标大小及地图、音乐卡片排列 |
@@ -98,7 +120,7 @@ Ultra 是本项目代号。车机在常规 CarPlay 画面上绘制浮窗，与 A
 
 ## 验证范围
 
-**Ultra Full RC1**已完成模拟安装、中断恢复及回滚检查。在 Apple 芯片 Mac 上验证了完整包的离线验签。Windows 为交叉编译和模拟，Intel Mac 仅核对架构。A5.2.12 增量版的历史实测不能替代本整合包的原厂直装验证。[完整验证说明](docs/full/Tests.md)
+**Ultra Full RC2** 已完成模拟安装、中断恢复及回滚检查。在 Apple 芯片 Mac 上验证了完整包的离线验签。Windows 为交叉编译和模拟，Intel Mac 仅核对架构。空调和音量条的实车记录来自独立增量版，完整包仍待原厂车机验证。[完整验证说明](docs/full/Tests.md)
 
 ## 免责声明
 

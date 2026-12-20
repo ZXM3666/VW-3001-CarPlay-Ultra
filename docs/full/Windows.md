@@ -1,13 +1,20 @@
 # 大众 3001 · Ultra Full 安装与回滚 · Windows
 
-**RC7.1.2 + V5 + A5.2.12 · 离线候选版 1**
+**RC7.1.2 + V6 + A5.2.12 · Ultra Full RC2 · 预发布**
+
 限 SW 3001 / HCN1.1.153 / skin1、已获授权的本车 root SSH。Ultra 是项目代号。此包基于常规 CarPlay，在车机上叠加车况与空调界面，与 Apple 官方 CarPlay Ultra 无关。
 
 > 仅离线验证。整合包未在出厂车机上安装。更改启动入口可能导致黑屏或反复重启。第 1 节可断网完成。第 2 节起需要车机，第 3B 节的恢复、安装、常驻和回滚会写车机。每次只执行一个步骤，出现异常就停下。请勿整篇粘贴进终端。
 >
-> 原厂机按 1 → 2 → 3A → 4 → 5 → 6 操作。第 7 节为可选回滚。改装机先备份，只有单独改过布局 JAR 才考虑 3B。若已安装 A5.2.12 增量版，请保留现状，不能叠装。
+> V6 只改音量显示。停车时逐次短按音量加减，核对每个原车步进亮灭一格，分别检查静音、媒体与导航。
+
+> 原厂机按 1 → 2 → 3A → 4 → 5 → 6 操作。第 7 节为可选回滚。改装机先备份，只有单独改过布局 JAR 才考虑 3B。若已安装其他全屏布局、旧版全量包或增量版，请保留现状，不能叠装。
 >
 > 包含原厂固件对照文件，仅供有权维护的匹配车辆本地使用。请勿自行转发。勿混用旧版签名、恢复盘或其他车辆的备份。安装无需旧版或旧配对资料。SSH 未授权时请停止，本包不含登录凭据。
+
+[下载 Windows 完整包](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/download/v3.0-ultra-a5.2.12-full-rc2/VW3001-Ultra-RC712-V6-A5212-Full-RC2-Windows-x64.zip) · [发布校验表](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/download/v3.0-ultra-a5.2.12-full-rc2/SHA256SUMS.txt) · [实车操作图解](https://github.com/ZXM3666/VW-ID3001-CarPlay/blob/v3.0-ultra-a5.2.12-full-rc2/docs/Guide.md)
+
+本平台 ZIP 的 SHA-256 为 `dc6fef886bc70efad81985f1f0320d9e6903314406a0a11870d3228aabf5a313`。
 
 ## 1. 准备工具和离线验包
 
@@ -21,15 +28,15 @@ Add-WindowsCapability -Online -Name OpenSSH.Client~~~~0.0.1.0
 
 ```powershell
 Set-Location "$HOME\Downloads"
-Get-FileHash -Algorithm SHA256 ".\VW3001-Ultra-RC712-V5-A5212-Full-RC1-Windows-x64.zip"
+Get-FileHash -Algorithm SHA256 ".\VW3001-Ultra-RC712-V6-A5212-Full-RC2-Windows-x64.zip"
 ```
 
 校验一致后解压。
 
 ```powershell
-if (Test-Path ".\VW3001-Ultra-RC712-V5-A5212-Full-RC1-Windows-x64") { throw "Use a fresh directory" }
-Expand-Archive -LiteralPath ".\VW3001-Ultra-RC712-V5-A5212-Full-RC1-Windows-x64.zip" -DestinationPath .
-Set-Location ".\VW3001-Ultra-RC712-V5-A5212-Full-RC1-Windows-x64"
+if (Test-Path ".\VW3001-Ultra-RC712-V6-A5212-Full-RC2-Windows-x64") { throw "Use a fresh directory" }
+Expand-Archive -LiteralPath ".\VW3001-Ultra-RC712-V6-A5212-Full-RC2-Windows-x64.zip" -DestinationPath .
+Set-Location ".\VW3001-Ultra-RC712-V6-A5212-Full-RC2-Windows-x64"
 py -3 --version
 ssh -V
 ```
@@ -64,7 +71,7 @@ ssh -o BatchMode=yes -o StrictHostKeyChecking=yes root@10.173.189.1 id -u
 如果重新打开终端，按实际解压路径重新进入目录。默认路径如下。
 
 ```powershell
-Set-Location "$HOME\Downloads\VW3001-Ultra-RC712-V5-A5212-Full-RC1-Windows-x64"
+Set-Location "$HOME\Downloads\VW3001-Ultra-RC712-V6-A5212-Full-RC2-Windows-x64"
 ```
 
 ## 3A. 备份和检查
@@ -157,7 +164,7 @@ Write-Output 'Recovery key verified'
 
 - CarPlay 直接全屏，检查高德分屏、图标、边缘触摸和缩放。右挥显示 195 像素原车栏，左挥或手移开后收回。顶部短横条隐藏，仍可从上沿下拉通知栏。
 - Volkswagen 返回 App-Connect 手机选择页，点当前 iPhone 返回全屏。原车导航主页保留四张标准卡片、卡片间透明、跟随原车状态显隐和开始引导后自动全屏。
-- V5 顶部条显示当前音量通道。媒体用双音符，导航播报期间用方格旗，静音加斜线。首次播放、切换和恢复音量需实测。
+- V6 顶部音量条按音源步长分段。低音量下短按一次加号、一次减号，应各变化一格并回到原值。媒体用双音符，导航播报期间用方格旗，静音加斜线。首次播放、切换和恢复音量需实测。
 - CarLife 保留适配，尚未实车验证。另测长时间停车、抢连、唤醒与实体键返回流畅度。原守护在满足其条件时可能尝试一次无线断开与重连。
 
 ### A5.2.12 浮窗验收
@@ -228,4 +235,4 @@ Write-Output 'Recovery key verified'
 
 ## 随包资料
 
-查看包内的 `Tests.md`、`DISCLAIMER.md`、`NOTICE.md` 和 `LICENSE`。本地整合基于一二三亖的原项目，适用部分保留原作者说明和 CC BY-NC-SA 4.0 许可。
+查看包内的 `Tests.md`、`DISCLAIMER.md`、`NOTICE.md` 和 `LICENSE`。本项目由一二三亖维护。请参阅[授权与来源](https://github.com/ZXM3666/VW-ID3001-CarPlay/blob/v3.0-ultra-a5.2.12-full-rc2/NOTICE.md)和[本次验证范围](https://github.com/ZXM3666/VW-ID3001-CarPlay/blob/v3.0-ultra-a5.2.12-full-rc2/docs/full/Tests.md)。
