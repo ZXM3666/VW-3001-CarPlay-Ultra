@@ -6,9 +6,41 @@
 
 ## CarPlay Ultra
 
-| 应用主页 | 地图与音乐 | 音乐播放 | 车道导航 |
-| :---: | :---: | :---: | :---: |
-| <a href="docs/images/carplay-apps.png"><img src="docs/images/carplay-apps.png" width="196" alt="应用主页"></a> | <a href="docs/images/carplay-dashboard.png"><img src="docs/images/carplay-dashboard.png" width="196" alt="地图与音乐"></a> | <a href="docs/images/carplay-music.png"><img src="docs/images/carplay-music.png" width="196" alt="音乐播放"></a> | <a href="docs/images/carplay-navigation.png"><img src="docs/images/carplay-navigation.png" width="196" alt="车道导航"></a> |
+点击图片放大，再点一次收起。
+
+<!-- 每行独立缩放。展开时用同一图片的零高占位调整列宽，保留原图的点击区域。 -->
+<table>
+  <tr>
+    <td align="center" valign="middle">
+      <details name="carplay-gallery">
+        <summary><strong>应用主页</strong><br><picture><img src="docs/images/carplay-apps.png" width="100%" alt="应用主页"></picture></summary>
+        <picture><img src="docs/images/carplay-apps.png" width="14340" height="0" alt=""></picture>
+      </details>
+    </td>
+    <td align="center" valign="middle">
+      <details name="carplay-gallery">
+        <summary><strong>地图与音乐</strong><br><picture><img src="docs/images/carplay-dashboard.png" width="100%" alt="地图与音乐"></picture></summary>
+        <picture><img src="docs/images/carplay-dashboard.png" width="14340" height="0" alt=""></picture>
+      </details>
+    </td>
+  </tr>
+</table>
+<table>
+  <tr>
+    <td align="center" valign="middle">
+      <details name="carplay-gallery">
+        <summary><strong>音乐播放</strong><br><picture><img src="docs/images/carplay-music.png" width="100%" alt="音乐播放"></picture></summary>
+        <picture><img src="docs/images/carplay-music.png" width="14340" height="0" alt=""></picture>
+      </details>
+    </td>
+    <td align="center" valign="middle">
+      <details name="carplay-gallery">
+        <summary><strong>车道导航</strong><br><picture><img src="docs/images/carplay-navigation.png" width="100%" alt="车道导航"></picture></summary>
+        <picture><img src="docs/images/carplay-navigation.png" width="14340" height="0" alt=""></picture>
+      </details>
+    </td>
+  </tr>
+</table>
 
 - **全屏与分屏**　在 App-Connect 选中 iPhone，应用以 1560 × 700 显示。车机会自动调整图标和地图、音乐卡片的显示比例。
 - **侧栏与通知**　右挥调出原车侧栏，左挥或移开手收起。从屏幕上沿中间下拉可查看原车通知。
