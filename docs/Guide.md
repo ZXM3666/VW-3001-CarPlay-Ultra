@@ -8,12 +8,12 @@
 
 <table>
   <tr>
-    <td align="center"><strong>常用</strong><br><a name="view-ultra-climate"><img src="images/preview/ultra-climate.jpg" width="380" alt="常用"></a></td>
-    <td align="center"><strong>送风</strong><br><a name="view-ultra-airflow"><img src="images/preview/ultra-airflow.jpg" width="380" alt="送风"></a></td>
+    <td width="50%" align="center"><strong>常用</strong><br><a name="view-ultra-climate"><img src="images/preview/ultra-climate.jpg" width="592" alt="常用"></a></td>
+    <td width="50%" align="center"><strong>送风</strong><br><a name="view-ultra-airflow"><img src="images/preview/ultra-airflow.jpg" width="592" alt="送风"></a></td>
   </tr>
   <tr>
-    <td align="center"><strong>加热</strong><br><a name="view-ultra-heating"><img src="images/preview/ultra-heating.jpg" width="380" alt="加热"></a></td>
-    <td align="center"><strong>智能</strong><br><a name="view-ultra-smart"><img src="images/preview/ultra-smart.jpg" width="380" alt="智能"></a></td>
+    <td width="50%" align="center"><strong>加热</strong><br><a name="view-ultra-heating"><img src="images/preview/ultra-heating.jpg" width="592" alt="加热"></a></td>
+    <td width="50%" align="center"><strong>智能</strong><br><a name="view-ultra-smart"><img src="images/preview/ultra-smart.jpg" width="592" alt="智能"></a></td>
   </tr>
 </table>
 
