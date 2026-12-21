@@ -73,10 +73,10 @@
 
 ## 下载与安装
 
-适用于 **SW 3001 / HCN1.1.153 / skin1**。按电脑系统下载一个 ZIP 即可，安装器、数据包、签名、操作说明和回滚工具都在里面。
+适用于 **SW 3001 / HCN1.1.153 / skin1**。按电脑系统选择一个 ZIP，内含安装器、数据包、签名、教程和回滚工具。
 
 <table>
-  <tr><th width="40%">电脑</th><th width="28%">下载</th><th width="32%">操作指南</th></tr>
+  <tr><th width="480">电脑</th><th width="336">下载</th><th width="384">操作指南</th></tr>
   <tr><td>Mac · Apple 芯片及 Intel</td><td align="center"><a href="https://github.com/ZXM3666/VW-3001-CarPlay-Ultra/releases/download/v5.2.18/CarPlay-Ultra-5.2.18-macOS-Universal.zip">macOS 通用版</a></td><td align="center"><a href="docs/full/Mac.md">安装、保留与回滚</a></td></tr>
   <tr><td>Windows 10/11 · x64</td><td align="center"><a href="https://github.com/ZXM3666/VW-3001-CarPlay-Ultra/releases/download/v5.2.18/CarPlay-Ultra-5.2.18-Windows-x64.zip">Windows 版</a></td><td align="center"><a href="docs/full/Windows.md">安装、保留与回滚</a></td></tr>
 </table>
