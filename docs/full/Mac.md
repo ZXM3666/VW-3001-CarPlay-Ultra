@@ -1,6 +1,6 @@
 # CarPlay Ultra · 安装与回滚 · Mac
 
-**5.2.17**
+**5.2.18**
 
 限 SW 3001 / HCN1.1.153 / skin1、已获授权的本车 root SSH。本项目 CarPlay Ultra 基于常规 CarPlay，在车机上叠加车况与空调界面，与 Apple 官方 CarPlay Ultra 无关。
 
@@ -11,9 +11,9 @@
 >
 > 包含原厂固件对照文件，仅供有权维护的匹配车辆本地使用。请勿转发厂商文件。勿混用其他签名、恢复盘或其他车辆的备份。安装无需旧版或旧配对资料。SSH 未授权时请停止，本包不含登录凭据。
 
-[下载 Mac 安装包](https://github.com/ZXM3666/VW-3001-CarPlay-Ultra/releases/download/v5.2.17/CarPlay-Ultra-5.2.17-macOS-Universal.zip) · [校验表](https://github.com/ZXM3666/VW-3001-CarPlay-Ultra/releases/download/v5.2.17/SHA256SUMS.txt) · [功能图解](https://github.com/ZXM3666/VW-3001-CarPlay-Ultra/blob/main/docs/Guide.md)
+[下载 Mac 安装包](https://github.com/ZXM3666/VW-3001-CarPlay-Ultra/releases/download/v5.2.18/CarPlay-Ultra-5.2.18-macOS-Universal.zip) · [校验表](https://github.com/ZXM3666/VW-3001-CarPlay-Ultra/releases/download/v5.2.18/SHA256SUMS.txt) · [功能图解](https://github.com/ZXM3666/VW-3001-CarPlay-Ultra/blob/main/docs/Guide.md)
 
-安装包的 SHA-256 为 `a9baa3326b86fd18aa3dd5596882f7f1dec2e2639ae9135367ceac7cc1e1f4a5`。
+安装包的 SHA-256 为 `28a92b612c38206324f0ed135ba5cd4aa0627af372d2b13549aa647281d95921`。
 
 ## 1. 准备工具和离线验包
 
@@ -21,14 +21,14 @@
 
 ```sh
 cd "$HOME/Downloads"
-shasum -a 256 "CarPlay-Ultra-5.2.17-macOS-Universal.zip"
+shasum -a 256 "CarPlay-Ultra-5.2.18-macOS-Universal.zip"
 ```
 
 若已有同名文件夹，请先换到空目录，避免混用。校验一致后解压。
 
 ```sh
-test ! -e "CarPlay-Ultra-5.2.17-macOS-Universal" && ditto -x -k "CarPlay-Ultra-5.2.17-macOS-Universal.zip" .
-cd "CarPlay-Ultra-5.2.17-macOS-Universal"
+test ! -e "CarPlay-Ultra-5.2.18-macOS-Universal" && ditto -x -k "CarPlay-Ultra-5.2.18-macOS-Universal.zip" .
+cd "CarPlay-Ultra-5.2.18-macOS-Universal"
 chmod u+x ./vw-install ./rollback.command
 python3.12 --version || python3 --version
 ssh -V
@@ -44,7 +44,7 @@ ssh -V
 ./vw-install files
 ```
 
-应同时出现 `SIGNATURE OK` 和 `Full712 local checks passed - CarPlay Ultra 5.2.17`。安装器用内置公钥验证 Ultra.zip 的 Ed25519 签名。此签名不代表 Apple 公证或 Windows 发布者认证。系统拦截、签名错误、文件不完整时停止，不关闭安全设置。后续操作始终在本目录执行。每次只跑当前步骤，失败时不要执行下一步。
+应同时出现 `SIGNATURE OK` 和 `Full712 local checks passed - CarPlay Ultra 5.2.18`。安装器用内置公钥验证 Ultra.zip 的 Ed25519 签名。此签名不代表 Apple 公证或 Windows 发布者认证。系统拦截、签名错误、文件不完整时停止，不关闭安全设置。后续操作始终在本目录执行。每次只跑当前步骤，失败时不要执行下一步。
 
 ## 2. 仅限获准的停车实测环境
 
@@ -64,7 +64,7 @@ ssh -o BatchMode=yes -o StrictHostKeyChecking=yes root@10.173.189.1 id -u
 如果重新打开终端，按实际解压路径重新进入目录。默认路径如下。
 
 ```sh
-cd "$HOME/Downloads/CarPlay-Ultra-5.2.17-macOS-Universal"
+cd "$HOME/Downloads/CarPlay-Ultra-5.2.18-macOS-Universal"
 ```
 
 ## 3A. 备份和检查
@@ -155,7 +155,7 @@ test -d "$U" && test ! -e "$U/UI3SAFE5.KEY" && cp -n "$B/UI3SAFE5.KEY" "$U/UI3SA
 
 - CarPlay Ultra 直接全屏，检查高德分屏、图标、边缘触摸和缩放。右挥显示 195 像素原车栏，左挥或手移开后收回。顶部短横条隐藏，仍可从上沿下拉通知栏。
 - Volkswagen 返回 App-Connect 手机选择页，点当前 iPhone 返回全屏。原车导航主页保留四张标准卡片、卡片间透明、跟随原车状态显隐和开始引导后自动全屏。
-- 顶部音量条显示当前音量通道。停车后以低音量测试，45 挡音源应显示 23 格，从第 8 挡调至 9、10 挡时，第 5 格先亮一半再补满。媒体用双音符，导航播报期间用方格旗，静音加斜线。检查首次播放、切换音源和恢复音量。
+- 顶部音量条显示当前音量通道。停车后以低音量测试，各音源均显示 23 格。45 挡音乐从第 8 挡调至 9、10 挡时，第 5 格先亮一半再补满。媒体用双音符，导航播报期间用方格旗，静音加斜线。检查首次播放、切换音源和恢复音量。
 - 检查长时间停车、抢连、唤醒与实体键返回流畅度。原守护在满足其条件时可能尝试一次无线断开与重连。
 
 ### 空调和车况

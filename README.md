@@ -1,6 +1,6 @@
 # VW-3001-CarPlay Ultra
 
-**大众 ID3001 全屏 CarPlay Ultra**　·　[下载安装包](https://github.com/ZXM3666/VW-3001-CarPlay-Ultra/releases/tag/v5.2.17)　·　[Mac 教程](docs/full/Mac.md)　·　[Windows 教程](docs/full/Windows.md)
+**大众 ID3001 全屏 CarPlay Ultra**　·　[下载安装包](https://github.com/ZXM3666/VW-3001-CarPlay-Ultra/releases/tag/v5.2.18)　·　[Mac 教程](docs/full/Mac.md)　·　[Windows 教程](docs/full/Windows.md)
 
 在全屏地图和音乐界面上也能调空调、看续航。右挥调出原车侧栏，收起后返回 CarPlay Ultra。
 
@@ -21,9 +21,9 @@
 | :---: | :---: |
 | <img src="docs/images/volume.png" width="320" alt="双音符图标，音乐音量条亮四格半"> | <img src="docs/images/volume-navigation.png" width="320" alt="方格旗图标，导航音量条亮到一半"> |
 
-播放音乐时调节音量，顶部显示**双音符**。导航正在播报时调节音量，顶部显示**方格旗**。静音时，图标上会出现斜线。
+音乐、导航、电话、语音和交通播报都使用 **23 格音量条**。双音符表示音乐，方格旗表示导航播报，其他音源显示扬声器。静音时图标带斜线。
 
-挡位较多时，**按一次亮半格，再按一次补满**。挡位较少时一挡一格，实际音量仍按原车步长调节。
+每个音源保留原车的音量步长。以 45 挡音乐为例，第 8 挡亮 4 格，第 9 挡亮 4 格半，第 10 挡亮 5 格。导航音量调到一半时，音量条也亮到一半。
 
 ## 空调与车况
 
@@ -49,8 +49,8 @@
 
 | 电脑 | 下载 | 操作指南 |
 |---|---|---|
-| Mac · Apple 芯片及 Intel | [macOS 通用版](https://github.com/ZXM3666/VW-3001-CarPlay-Ultra/releases/download/v5.2.17/CarPlay-Ultra-5.2.17-macOS-Universal.zip) | [安装、保留与回滚](docs/full/Mac.md) |
-| Windows 10/11 · x64 | [Windows 版](https://github.com/ZXM3666/VW-3001-CarPlay-Ultra/releases/download/v5.2.17/CarPlay-Ultra-5.2.17-Windows-x64.zip) | [安装、保留与回滚](docs/full/Windows.md) |
+| Mac · Apple 芯片及 Intel | [macOS 通用版](https://github.com/ZXM3666/VW-3001-CarPlay-Ultra/releases/download/v5.2.18/CarPlay-Ultra-5.2.18-macOS-Universal.zip) | [安装、保留与回滚](docs/full/Mac.md) |
+| Windows 10/11 · x64 | [Windows 版](https://github.com/ZXM3666/VW-3001-CarPlay-Ultra/releases/download/v5.2.18/CarPlay-Ultra-5.2.18-Windows-x64.zip) | [安装、保留与回滚](docs/full/Windows.md) |
 
 [安装包校验](docs/full/Verify.md) · [风险与恢复限制](DISCLAIMER.md)
 
