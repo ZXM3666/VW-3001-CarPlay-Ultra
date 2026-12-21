@@ -1,6 +1,6 @@
 # 安装包校验
 
-[安装包下载](https://github.com/ZXM3666/Ultra/releases/tag/v5.2.17) · [SHA-256 校验表](https://github.com/ZXM3666/Ultra/releases/download/v5.2.17/SHA256SUMS.txt) · [Mac 教程](Mac.md) · [Windows 教程](Windows.md)
+[安装包下载](https://github.com/ZXM3666/VW-3001-CarPlay-Ultra/releases/tag/v5.2.17) · [SHA-256 校验表](https://github.com/ZXM3666/VW-3001-CarPlay-Ultra/releases/download/v5.2.17/SHA256SUMS.txt) · [Mac 教程](Mac.md) · [Windows 教程](Windows.md)
 
 下载与电脑对应的完整 ZIP，按教程第一节核对 SHA-256。只解压外层，在安装目录执行安装器的 `files` 命令，确认显示 `SIGNATURE OK` 且文件检查通过。校验不通过时停止操作，重新获取同一发行包。
 
@@ -14,7 +14,7 @@
 
 ## 单独核对数据包
 
-安装器内置 Ed25519 公钥。原始公钥十六进制值为 `a4e26662e184bbbfff275680038db69001486e9d891cd8b14bb13174637e3989`。如需独立核对，可下载 [数据包](https://github.com/ZXM3666/Ultra/releases/download/v5.2.17/Ultra.zip)、[签名](https://github.com/ZXM3666/Ultra/releases/download/v5.2.17/Ultra.zip.sig) 和 [公钥](https://github.com/ZXM3666/Ultra/releases/download/v5.2.17/Ultra-public.pem)，放在同一目录，用支持 Ed25519 的 OpenSSL 执行下方命令。
+安装器内置 Ed25519 公钥。原始公钥十六进制值为 `a4e26662e184bbbfff275680038db69001486e9d891cd8b14bb13174637e3989`。如需独立核对，可下载 [数据包](https://github.com/ZXM3666/VW-3001-CarPlay-Ultra/releases/download/v5.2.17/Ultra.zip)、[签名](https://github.com/ZXM3666/VW-3001-CarPlay-Ultra/releases/download/v5.2.17/Ultra.zip.sig) 和 [公钥](https://github.com/ZXM3666/VW-3001-CarPlay-Ultra/releases/download/v5.2.17/Ultra-public.pem)，放在同一目录，用支持 Ed25519 的 OpenSSL 执行下方命令。
 
 ```sh
 openssl pkeyutl -verify -pubin -inkey Ultra-public.pem -rawin -in Ultra.zip -sigfile Ultra.zip.sig
