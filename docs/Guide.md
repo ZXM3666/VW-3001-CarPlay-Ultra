@@ -6,17 +6,24 @@
 
 > **请用左上角 × 收起浮窗。** 实拍图中 × 的位置与安装包界面不同。 要关闭空调，请点「电源」。请停车后操作，按钮会改变车辆实际设置。横线表示当前没有显示有效读数，不能据此判定开关状态。具体可用项目以车辆配置和原车回读为准。
 
-## 1　常用
+<table>
+  <tr>
+    <td align="center"><strong>常用</strong><br><a name="view-ultra-climate"><img src="images/preview/ultra-climate.jpg" width="380" alt="常用"></a></td>
+    <td align="center"><strong>送风</strong><br><a name="view-ultra-airflow"><img src="images/preview/ultra-airflow.jpg" width="380" alt="送风"></a></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>加热</strong><br><a name="view-ultra-heating"><img src="images/preview/ultra-heating.jpg" width="380" alt="加热"></a></td>
+    <td align="center"><strong>智能</strong><br><a name="view-ultra-smart"><img src="images/preview/ultra-smart.jpg" width="380" alt="智能"></a></td>
+  </tr>
+</table>
 
-<a href="images/ultra-climate.jpg"><img src="images/preview/ultra-climate.jpg" width="360" alt="常用页，左侧快捷开关，中间温度、风量和出风方向，右侧座舱选区"></a>
+## 1　常用
 
 1. 在右侧座舱图点主驾或副驾圆钮，确认中间标题切换到需要调节的一侧。照片中选中的是主驾。
 2. 红色上箭头升温，蓝色下箭头降温。风扇上、下的白色箭头调节风量。旁边可选风挡、吹面或吹脚。
 3. 左列可控制空调电源、AUTO、A/C、温区同步和内循环。需要单独调节副驾温度时，先查看「同步」状态。
 
 ## 2　送风
-
-<a href="images/ultra-airflow.jpg"><img src="images/preview/ultra-airflow.jpg" width="360" alt="送风九宫格，三行分别为风向、自动功能与强力制冷、送风强度"></a>
 
 | 想调什么 | 在哪里操作 |
 |---|---|
@@ -26,15 +33,11 @@
 
 ## 3　加热
 
-<a href="images/ultra-heating.jpg"><img src="images/preview/ultra-heating.jpg" width="360" alt="加热页，上排主驾显示三格红灯，中间座椅自动加热开启，下排选中自动高挡"></a>
-
 **手动调座椅**　点上排主驾或副驾，每次前进一挡，按 **关 → 1 → 2 → 3 → 关** 循环。图中主驾下方三格红灯表示手动 3 挡。右侧为方向盘加热，需车辆支持。
 
 **设自动强度**　点中间整条「座椅自动加热」，待开关确认后，再点下排的自动低挡、自动中挡或自动高挡。图中青色短线标出了总开关和自动高挡。下排设定自动加热强度，上排显示各座椅当前的手动挡位。若状态迟迟未更新，请停止连点，用原车界面核对。
 
 ## 4　智能
-
-<a href="images/ultra-smart.jpg"><img src="images/preview/ultra-smart.jpg" width="360" alt="智能页，包含智能除雾、换新风、快速制冷和制热，以及脚部、暖手和前排分区"></a>
 
 - 第一排按需要选择智能除雾、换新风、快速制冷或快速制热。
 - 第二排提供脚部降温、脚部加热和暖手。
@@ -42,7 +45,7 @@
 
 ## 5　车况与空调双栏
 
-<a href="images/ultra-dashboard.jpg"><img src="images/preview/ultra-dashboard.jpg" width="360" alt="双栏界面，左侧仪表和能耗统计，右侧常用空调页"></a>
+<a name="view-ultra-dashboard"><img src="images/preview/ultra-dashboard.jpg" width="640" alt="车况双栏"></a>
 
 点「显示车况」后，空调缩到右侧。左侧表盘中央是车速，下方是预计续航。照片拍摄时车辆静止，显示 **0 km/h**，预计续航 **151 km**，剩余电量 **37%**。这些数字只代表拍摄时的状态。
 

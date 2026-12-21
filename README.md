@@ -6,39 +6,14 @@
 
 ## CarPlay Ultra
 
-点击图片放大，再点一次收起。
-
-<!-- 每行独立缩放。展开时用同一图片的零高占位调整列宽，保留原图的点击区域。 -->
 <table>
   <tr>
-    <td align="center" valign="middle">
-      <details name="carplay-gallery">
-        <summary><strong>应用主页</strong><br><picture><img src="docs/images/carplay-apps.png" width="100%" alt="应用主页"></picture></summary>
-        <picture><img src="docs/images/carplay-apps.png" width="14340" height="0" alt=""></picture>
-      </details>
-    </td>
-    <td align="center" valign="middle">
-      <details name="carplay-gallery">
-        <summary><strong>地图与音乐</strong><br><picture><img src="docs/images/carplay-dashboard.png" width="100%" alt="地图与音乐"></picture></summary>
-        <picture><img src="docs/images/carplay-dashboard.png" width="14340" height="0" alt=""></picture>
-      </details>
-    </td>
+    <td align="center"><strong>应用主页</strong><br><a name="view-carplay-apps"><img src="docs/images/carplay-apps.png" width="380" alt="应用主页"></a></td>
+    <td align="center"><strong>地图与音乐</strong><br><a name="view-carplay-dashboard"><img src="docs/images/carplay-dashboard.png" width="380" alt="地图与音乐"></a></td>
   </tr>
-</table>
-<table>
   <tr>
-    <td align="center" valign="middle">
-      <details name="carplay-gallery">
-        <summary><strong>音乐播放</strong><br><picture><img src="docs/images/carplay-music.png" width="100%" alt="音乐播放"></picture></summary>
-        <picture><img src="docs/images/carplay-music.png" width="14340" height="0" alt=""></picture>
-      </details>
-    </td>
-    <td align="center" valign="middle">
-      <details name="carplay-gallery">
-        <summary><strong>车道导航</strong><br><picture><img src="docs/images/carplay-navigation.png" width="100%" alt="车道导航"></picture></summary>
-        <picture><img src="docs/images/carplay-navigation.png" width="14340" height="0" alt=""></picture>
-      </details>
-    </td>
+    <td align="center"><strong>音乐播放</strong><br><a name="view-carplay-music"><img src="docs/images/carplay-music.png" width="380" alt="音乐播放"></a></td>
+    <td align="center"><strong>车道导航</strong><br><a name="view-carplay-navigation"><img src="docs/images/carplay-navigation.png" width="380" alt="车道导航"></a></td>
   </tr>
 </table>
 
@@ -49,9 +24,16 @@
 
 ### 车机音量控制
 
-| 音乐音量 | 导航音量 |
-| :---: | :---: |
-| <img src="docs/images/volume.png" width="320" alt="双音符图标，音乐音量条亮四格半"> | <img src="docs/images/volume-navigation.png" width="320" alt="方格旗图标，导航音量条亮到一半"> |
+<table>
+  <tr>
+    <td align="center"><strong>音乐音量</strong><br><a name="view-volume"><img src="docs/images/volume.png" width="320" alt="音乐音量"></a></td>
+    <td align="center"><strong>导航音量</strong><br><a name="view-volume-navigation"><img src="docs/images/volume-navigation.png" width="320" alt="导航音量"></a></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>音乐静音</strong><br><a name="view-volume-muted"><img src="docs/images/volume-muted.png" width="320" alt="音乐静音"></a></td>
+    <td align="center"><strong>导航静音</strong><br><a name="view-volume-navigation-muted"><img src="docs/images/volume-navigation-muted.png" width="320" alt="导航静音"></a></td>
+  </tr>
+</table>
 
 音乐、导航、电话、语音和交通播报都使用 **23 格音量条**。双音符表示音乐，方格旗表示导航播报，其他音源显示扬声器。静音时图标带斜线。
 
@@ -59,17 +41,30 @@
 
 ## 空调与车况
 
-| 常用 | 送风 | 加热 | 智能 | 车况双栏 |
-| :---: | :---: | :---: | :---: | :---: |
-| <a href="docs/images/ultra-climate.jpg"><img src="docs/images/preview/ultra-climate.jpg" width="154" alt="常用"></a> | <a href="docs/images/ultra-airflow.jpg"><img src="docs/images/preview/ultra-airflow.jpg" width="154" alt="送风"></a> | <a href="docs/images/ultra-heating.jpg"><img src="docs/images/preview/ultra-heating.jpg" width="154" alt="加热"></a> | <a href="docs/images/ultra-smart.jpg"><img src="docs/images/preview/ultra-smart.jpg" width="154" alt="智能"></a> | <a href="docs/images/ultra-dashboard.jpg"><img src="docs/images/preview/ultra-dashboard.jpg" width="154" alt="车况双栏"></a> |
+<table>
+  <tr>
+    <td align="center"><strong>常用</strong><br><a name="view-ultra-climate"><img src="docs/images/preview/ultra-climate.jpg" width="380" alt="常用"></a></td>
+    <td align="center"><strong>送风</strong><br><a name="view-ultra-airflow"><img src="docs/images/preview/ultra-airflow.jpg" width="380" alt="送风"></a></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>加热</strong><br><a name="view-ultra-heating"><img src="docs/images/preview/ultra-heating.jpg" width="380" alt="加热"></a></td>
+    <td align="center"><strong>智能</strong><br><a name="view-ultra-smart"><img src="docs/images/preview/ultra-smart.jpg" width="380" alt="智能"></a></td>
+  </tr>
+</table>
 
 - **常用**　选择主驾或副驾，调节温度、风量和风向，切换 AUTO、A/C、同步和内循环。
 - **送风**　选择吹面、吹脚或吹风挡，调节自动送风强度，也可开启自动内循环或强力制冷。
 - **加热**　主副驾座椅可独立调节，点按时依次切换「关 → 1 → 2 → 3 → 关」。自动加热可选低、中、高三挡。方向盘加热开关视车型配置而定。
 - **智能**　可一键除雾、换新风、快速制冷或制热，也可调节脚部冷暖、开启暖手或选择前排分区。
-- **车况**　查看车速、剩余电量、续航、里程和能耗。点车速切换四种表盘，点平均电耗切换统计周期。
 
-点「显示车况」可同时查看车况和空调，点「隐藏车况」可恢复全屏空调。下次打开时会保留上次的布局和表盘。
+### 车况双栏
+
+<table>
+  <tr>
+    <td width="50%"><a name="view-ultra-dashboard"><img src="docs/images/preview/ultra-dashboard.jpg" width="380" alt="车况双栏"></a></td>
+    <td width="50%">点「显示车况」，左侧显示车速、电量、续航、里程和能耗，右侧保留空调控制。<br><br>点车速切换四种表盘，点平均电耗切换统计周期。点「隐藏车况」恢复全屏空调。下次打开时会保留布局和表盘。</td>
+  </tr>
+</table>
 
 [查看实车操作图解](docs/Guide.md)
 
@@ -98,4 +93,4 @@
 
 感谢车友们分享用车体验。赞赏完全自愿。
 
-<img src="docs/images/wechat-appreciation.jpg" width="180" alt="一二三亖的微信赞赏码">
+<a name="view-wechat-appreciation"><img src="docs/images/wechat-appreciation.jpg" width="180" alt="一二三亖的微信赞赏码"></a>
