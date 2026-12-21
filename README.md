@@ -2,7 +2,7 @@
 
 **大众 ID3001 全屏 CarPlay**　·　[下载安装包](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/tag/v5.2.17)　·　[Mac 教程](docs/full/Mac.md)　·　[Windows 教程](docs/full/Windows.md)
 
-在全屏地图和音乐界面上，点白色风扇就能调空调、看续航。右挥调出原车侧栏，收起后继续使用 CarPlay。
+在全屏地图和音乐界面上也能调空调、看续航。右挥调出原车侧栏，收起后继续使用 CarPlay。
 
 ## CarPlay
 
@@ -27,17 +27,15 @@
 | :---: | :---: | :---: | :---: | :---: |
 | <a href="docs/images/ultra-climate.jpg"><img src="docs/images/preview/ultra-climate.jpg" width="154" alt="常用"></a> | <a href="docs/images/ultra-airflow.jpg"><img src="docs/images/preview/ultra-airflow.jpg" width="154" alt="送风"></a> | <a href="docs/images/ultra-heating.jpg"><img src="docs/images/preview/ultra-heating.jpg" width="154" alt="加热"></a> | <a href="docs/images/ultra-smart.jpg"><img src="docs/images/preview/ultra-smart.jpg" width="154" alt="智能"></a> | <a href="docs/images/ultra-dashboard.jpg"><img src="docs/images/preview/ultra-dashboard.jpg" width="154" alt="车况双栏"></a> |
 
-点 CarPlay 左侧的**白色风扇**打开面板。**左上角 × 只收起面板**，要关闭空调请点「电源」。
+- **常用**　选择主驾或副驾，调节温度、风量和风向，切换 AUTO、A/C、同步和内循环。
+- **送风**　选择吹面、吹脚或吹风挡，调节自动送风强度，也可开启自动内循环或强力制冷。
+- **加热**　主副驾座椅可独立调节，点按时依次切换「关 → 1 → 2 → 3 → 关」。自动加热可选低、中、高三挡。方向盘加热开关视车型配置而定。
+- **智能**　可一键除雾、换新风、快速制冷或制热，也可调节脚部冷暖、开启暖手或选择前排分区。
+- **车况**　查看车速、剩余电量、续航、里程和能耗。点车速切换四种表盘，点平均电耗切换统计周期。
 
-| 页面 | 可以做什么 |
-|---|---|
-| 常用 | 选主驾或副驾，调温度、风量和风向，切换 AUTO、A/C、同步与内循环 |
-| 送风 | 选吹面、吹脚或吹风挡，调整自动送风强度，开启自动内循环或强力制冷 |
-| 加热 | 主副驾分别按关 → 1 → 2 → 3 → 关循环。开启座椅自动加热后，可选低、中、高。支持方向盘加热的车辆可在这里开关 |
-| 智能 | 除雾、换新风、快速制冷制热、脚部降温或加热、暖手和前排分区 |
-| 车况 | 查看车速、剩余电量、续航、里程和能耗。点车速轮换四种表盘，点平均电耗切换统计周期 |
+点「显示车况」可同时查看车况和空调，点「隐藏车况」可恢复全屏空调。下次打开时会保留上次的布局和表盘。
 
-点「显示车况」切到双栏，点「隐藏车况」让空调占满面板。下次打开会记住布局和表盘。[查看实车操作图解](docs/Guide.md)
+[查看实车操作图解](docs/Guide.md)
 
 空调操作会改变车辆实际设置。可用功能取决于车辆配置，行驶数据以原车仪表为准。
 
@@ -60,11 +58,8 @@
 
 本项目基于常规 CarPlay，由车机绘制空调与车况面板，与 Apple 官方 CarPlay Ultra 无关。程序闭源，仅供个人非商业使用。
 
-<details>
-<summary>微信赞赏</summary>
+### 微信赞赏
 
-谢谢车友们分享日常使用中的反馈。赞赏完全自愿。
+感谢车友们分享用车体验。赞赏完全自愿。
 
 <img src="docs/images/wechat-appreciation.jpg" width="180" alt="一二三亖的微信赞赏码">
-
-</details>
