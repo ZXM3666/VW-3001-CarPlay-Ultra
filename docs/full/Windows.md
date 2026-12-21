@@ -11,7 +11,7 @@
 >
 > 包含原厂固件对照文件，仅供有权维护的匹配车辆本地使用。请勿转发厂商文件。勿混用其他签名、恢复盘或其他车辆的备份。安装无需旧版或旧配对资料。SSH 未授权时请停止，本包不含登录凭据。
 
-[下载 Windows 安装包](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/download/v5.2.17/CarPlay-Ultra-5.2.17-Windows-x64.zip) · [校验表](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/download/v5.2.17/SHA256SUMS.txt) · [功能图解](https://github.com/ZXM3666/VW-ID3001-CarPlay/blob/v5.2.17/docs/Guide.md)
+[下载 Windows 安装包](https://github.com/ZXM3666/Ultra/releases/download/v5.2.17/CarPlay-Ultra-5.2.17-Windows-x64.zip) · [校验表](https://github.com/ZXM3666/Ultra/releases/download/v5.2.17/SHA256SUMS.txt) · [功能图解](https://github.com/ZXM3666/Ultra/blob/v5.2.17/docs/Guide.md)
 
 安装包的 SHA-256 为 `2731b2ae9ba9907155b472b5baff86df0bbc70541acf753b14d0dce8ff6be540`。
 

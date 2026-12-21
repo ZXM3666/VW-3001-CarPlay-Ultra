@@ -1,6 +1,6 @@
-# CarPlay Ultra
+# Ultra
 
-**大众 ID3001 全屏 CarPlay**　·　[下载安装包](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/tag/v5.2.17)　·　[Mac 教程](docs/full/Mac.md)　·　[Windows 教程](docs/full/Windows.md)
+**大众 ID3001 全屏 CarPlay**　·　[下载安装包](https://github.com/ZXM3666/Ultra/releases/tag/v5.2.17)　·　[Mac 教程](docs/full/Mac.md)　·　[Windows 教程](docs/full/Windows.md)
 
 在全屏地图和音乐界面上也能调空调、看续航。右挥调出原车侧栏，收起后继续使用 CarPlay。
 
@@ -45,8 +45,8 @@
 
 | 电脑 | 下载 | 操作指南 |
 |---|---|---|
-| Mac · Apple 芯片及 Intel | [macOS 通用版](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/download/v5.2.17/CarPlay-Ultra-5.2.17-macOS-Universal.zip) | [安装、保留与回滚](docs/full/Mac.md) |
-| Windows 10/11 · x64 | [Windows 版](https://github.com/ZXM3666/VW-ID3001-CarPlay/releases/download/v5.2.17/CarPlay-Ultra-5.2.17-Windows-x64.zip) | [安装、保留与回滚](docs/full/Windows.md) |
+| Mac · Apple 芯片及 Intel | [macOS 通用版](https://github.com/ZXM3666/Ultra/releases/download/v5.2.17/CarPlay-Ultra-5.2.17-macOS-Universal.zip) | [安装、保留与回滚](docs/full/Mac.md) |
+| Windows 10/11 · x64 | [Windows 版](https://github.com/ZXM3666/Ultra/releases/download/v5.2.17/CarPlay-Ultra-5.2.17-Windows-x64.zip) | [安装、保留与回滚](docs/full/Windows.md) |
 
 [安装包校验](docs/full/Verify.md) · [风险与恢复限制](DISCLAIMER.md)
 
